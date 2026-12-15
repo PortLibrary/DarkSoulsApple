@@ -13,7 +13,8 @@ Build 26 · ARM64 · Minimum deployment target iOS 17.0
 - 97 context equivalence comparisons passed.
 - One million queue jobs with three consumers: no missing, duplicate or corrupt descriptors in the fixture.
 - Short local Undead Burg route: mean display FPS 29.80 (RC5: 28.33), worst hitch 141.67 ms (RC5: 150 ms). Sample duration and camera position differed, so these are not controlled device benchmarks.
-- RC6 build and IPA integrity checks passed. Physical iPhone testing, sustained combat, full visual validation and separate SPU stack fixture remain incomplete.
+- Physical device test: iPhone 17 Pro (A19 Pro) — 30 FPS achieved during gameplay, as reported by the project owner.
+- RC6 build and IPA integrity checks passed. Sustained combat, full visual validation and the separate SPU stack fixture remain incomplete.
 
 ## Known limitations
 Unseen shaders, frame drops, graphical defects and memory pressure can still occur. No universal 30/60 FPS guarantee. This is documentation for a development candidate, not a distributed game binary.
