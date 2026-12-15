@@ -6,6 +6,8 @@ Experimental native ARM64 iOS recompilation project for Dark Souls, by [PortLibr
 
 **Tested on iPhone 17 Pro — 30 FPS achieved in gameplay.**
 
+**PlayCover on Apple Silicon Mac — smooth gameplay at the 30 FPS target.**
+
 ## Features
 - Metal rendering at original 720p resolution with accurate shaders.
 - 30 FPS target, automatic SPU workers and fixed pacing.
@@ -18,7 +20,7 @@ Experimental native ARM64 iOS recompilation project for Dark Souls, by [PortLibr
 - Local development requires macOS, Xcode, CMake, Ninja and upstream recompilation tools.
 
 ## Development status
-RC6 passed targeted tests and a short local PlayCover gameplay route. RC6 has also been tested on a physical iPhone 17 Pro (A19 Pro), with 30 FPS reported during gameplay by the project owner. Sustained frame pacing and performance across all areas have not yet been independently benchmarked. Frame drops and graphical defects may remain. See [release notes](RELEASE_NOTES.md).
+RC6 passed targeted tests and a short local PlayCover gameplay route on an M1 Pro Mac. The project owner reports very smooth gameplay in PlayCover. RC6 has also been tested on a physical iPhone 17 Pro (A19 Pro), with 30 FPS reported during gameplay by the project owner. Sustained frame pacing and performance across all areas have not yet been independently benchmarked. Frame drops and graphical defects may remain. See [release notes](RELEASE_NOTES.md).
 
 ## Credits and rights
 - [dark-souls-ps3-recomp](https://github.com/timboat/dark-souls-ps3-recomp) — timboat (MIT).
